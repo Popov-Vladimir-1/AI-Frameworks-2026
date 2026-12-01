@@ -5,7 +5,7 @@
 ## Данные
 
 - [VertebralColumnDataSet](https://www.kaggle.com/datasets/caesarlupum/vertebralcolumndataset) - классификация пациентов по шести биомеханическим признакам.
-- [Automobile Dataset](https://www.kaggle.com/datasets/toramky/automobile-dataset) - прогноз цены автомобиля.
+- [Graduate Admission 2](https://www.kaggle.com/datasets/mohansacharya/graduate-admissions) - прогноз Chance of Admit по учебным показателям и исследовательскому опыту.
 
 Используются те же разбиения, что и в предыдущих лабораторных.
 
@@ -13,7 +13,7 @@
 
 1. Подготовка признаков и обучение исходных деревьев.
 2. Проверка ограничений глубины и размера листа.
-3. Проверка критериев, весов классов, категорий и преобразования цели.
+3. Проверка критериев, весов классов, категорий и логит-преобразования цели.
 4. Подбор параметров на кросс-валидации.
 5. Собственные реализации и сравнение результатов.
 
@@ -23,7 +23,7 @@
 
 - `lab3_trees.ipynb` - код, пояснения и результаты.
 - `column_3C.csv` - данные классификации.
-- `Automobile_data.csv` - данные регрессии.
+- `Admission_Predict_Ver1.1.csv` - данные Graduate Admission для регрессии.
 
 ## Запуск
 

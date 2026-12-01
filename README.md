@@ -21,6 +21,6 @@
 ## Данные
 
 - [VertebralColumnDataSet](https://www.kaggle.com/datasets/caesarlupum/vertebralcolumndataset) - классификация пациентов на три класса по биомеханическим признакам.
-- [Automobile Dataset](https://www.kaggle.com/datasets/toramky/automobile-dataset) - прогноз цены автомобиля.
+- [Graduate Admission 2](https://www.kaggle.com/datasets/mohansacharya/graduate-admissions) - прогноз Chance of Admit по показателям заявок на обучение.
 
 Во всех работах используются одинаковые разбиения данных. Основные метрики - F1 macro для классификации и RMSE для регрессии.

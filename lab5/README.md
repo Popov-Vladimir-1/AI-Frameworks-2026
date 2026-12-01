@@ -5,7 +5,7 @@
 ## Входные данные
 
 - [VertebralColumnDataSet](https://www.kaggle.com/datasets/caesarlupum/vertebralcolumndataset) - классификация пациентов по шести биомеханическим признакам. Данные в `column_3C.csv`.
-- [Automobile Dataset](https://www.kaggle.com/datasets/toramky/automobile-dataset) - прогноз цены автомобиля. Данные в `Automobile_data.csv`.
+- [Graduate Admission 2](https://www.kaggle.com/datasets/mohansacharya/graduate-admissions) - прогноз Chance of Admit по учебным показателям и исследовательскому опыту. Данные в `Admission_Predict_Ver1.1.csv`.
 
 Разбиения на обучение и тест совпадают с предыдущими лабораторными. Параметры подбираются на пяти фолдах обучающей выборки.
 
